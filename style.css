@@ -1,0 +1,213 @@
+nav{
+    display: flex;
+    align-items: center;  
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    gap: 30px;
+}
+ul li{
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+}
+.logo{
+    background-color: #257242;
+    border-radius: 50%;
+    height: 60px;
+    width: 100px;
+    font-size: 18px;
+    margin-left: 15px;
+    color: rgb(243, 141, 9);
+    text-align: center;
+}
+
+.Accueil{
+    min-height: 70vh;
+  background-image:url(images/12.jpeg);
+  background-size: cover;
+  background-position: center;
+   text-align: center;
+    color: rgb(246, 244, 244);
+    display: flex;
+    justify-content: space-between;
+    font-size: 25px;
+    font-weight: 300;
+}
+.Accueil .p-b{
+    color: rgb(241, 108, 7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Accueil a {
+    background-color: rgb(241, 136, 7);
+    border-radius: 10px;
+    font-size: 20px;
+    height: 35px;
+    color: white;
+    text-decoration:none ;
+}
+.Accueil a:hover{
+    color: rgb(227, 128, 7);
+}
+.Produits .card-container{
+      display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+/* Style d’une carte */
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+/* Animation au survol */
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* Image dans la carte */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Titre */
+.card h3 {
+  margin: 15px 0 10px;
+  font-size: 20px;
+}
+
+/* Texte */
+.card p {
+  padding: 0 15px 20px;
+  font-size: 15px;
+  color: #0c0c0c;
+}
+.prix {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: #26241f;
+  margin-bottom: 15px;
+}
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.btnb {
+  background-color: #584f21;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  width: 100%;       /* même largeur */
+  margin-top: auto;  /* aligné en bas */
+}
+
+.btnb:hover {
+  background-color: #8a7b2f;
+}
+
+
+.Produits h1{
+    text-align: center;
+    margin:0 auto;
+    margin-top: 35px;
+}
+footer{
+    background-color: #0c0c0c;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+footer .foot2 i{
+font-size: 25px;
+}
+section h1{
+ text-align: center;
+    margin:0 auto;
+    margin-top: 35px;   
+}
+/* responsive design */
+@media (max-width: 768px){
+  .Accueil{
+    height: auto;
+    flex-direction: column;
+    padding: 50px 20px;
+    text-align: center;
+  }
+  .Accueil h1{
+    font-size: 28px;
+  }
+  .Accueil p{
+    font-size: 18px;
+  }
+  .Accueil a{
+    font-size: 18px;
+    padding: 10px 15px;
+    margin-top: 20px;
+  }
+}
+.Produits .card-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.Produits .card-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1024px){
+  .Produits .card-container{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px){
+  .Produits .card-container{
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+@media (max-width: 768px){
+  footer{
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    padding: 20px 10px;
+  }
+  footer .foot2 i{
+    font-size: 20px;
+  }
+}
+
